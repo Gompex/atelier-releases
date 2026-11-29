@@ -2,7 +2,7 @@
 <p align="center"><b>PC-first windows for FINAL FANTASY XIV.</b><br>
 Mouse-and-keyboard replacements for the game's console-style windows, as a Dalamud plugin.</p>
 <p align="center">
-<img alt="Version 0.19.0.0" src="https://img.shields.io/badge/version-0.19.0.0-E09A2B">
+<img alt="Version 0.26.0.0" src="https://img.shields.io/badge/version-0.26.0.0-E09A2B">
 <img alt="Dalamud API 15" src="https://img.shields.io/badge/Dalamud%20API-15-3D63B8">
 <img alt="Skins: Ledger, Heraldry, Signal" src="https://img.shields.io/badge/skins-Ledger%20%C2%B7%20Heraldry%20%C2%B7%20Signal-2F7A4C">
 </p>
@@ -69,8 +69,8 @@ Also: **Glamour Dresser** (search, filters, one-click Restore and Try On) and **
 
 ## Version
 
-Current version: **0.19.0.0**
+Current version: **0.26.0.0**
 
-**What's new:** New Materia window: every piece with slots in one list, stat caps and success chances before you try, warnings for over-cap stats and advanced slots, and one-click Meld and Retrieve through the game's own melding. Opens from the game's Materia Melding or Meld Materia on an item; switch it on in /atelier settings.
+**What's new:** 0.26: Character Profile tab (titles, gear condition, Repair), condition and spiritbond bars on gear, crafter/gatherer stats, Shift+click links items in chat, currency exchange shops (tomestones, gemstones), market listings show materia and sort by any column, Buy back tab, new Collectables appraiser window, Teleport banner with zone art and the game's favoured/free/home markers, Social rebuilt (Party, Search, Blocked tabs; Search Info and Adventurer Plate; opens from the Social hotkey), Party Finder language and purpose filters.
 
 This repository only holds the release zips and `repo.json` for Dalamud. The source is not here.
