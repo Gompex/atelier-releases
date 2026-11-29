@@ -2,7 +2,7 @@
 <p align="center"><b>PC-first windows for FINAL FANTASY XIV.</b><br>
 Mouse-and-keyboard replacements for the game's console-style windows, as a Dalamud plugin.</p>
 <p align="center">
-<img alt="Version 0.11.0.0" src="https://img.shields.io/badge/version-0.11.0.0-E09A2B">
+<img alt="Version 0.18.0.0" src="https://img.shields.io/badge/version-0.18.0.0-E09A2B">
 <img alt="Dalamud API 15" src="https://img.shields.io/badge/Dalamud%20API-15-3D63B8">
 <img alt="Skins: Ledger, Heraldry, Signal" src="https://img.shields.io/badge/skins-Ledger%20%C2%B7%20Heraldry%20%C2%B7%20Signal-2F7A4C">
 </p>
@@ -69,8 +69,8 @@ Also: **Glamour Dresser** (search, filters, one-click Restore and Try On) and **
 
 ## Version
 
-Current version: **0.11.0.0**
+Current version: **0.18.0.0**
 
-**What's new:** New windows: Teleport, Collections, Social, Vendor shop, Journal, Achievements & Hunting Log, Party Finder, Market Board. Character: Look tab (dyes, glamour, plates), recommended gear, gearset update/rename/save, reliable equipping. Duty Finder artwork banners.
+**What's new:** Glamour Dresser window. Duty Finder: big artwork banner and every duty's loot with Try on. Market Board: browse by category like the game, compare with what you wear, Try on. Shop: item details on hover. Character: helmet and visor toggles; right-click gear to dye, repair, glamour or desynthesise. Journal: levequests with the Initiate button. Buttons and lists respond to clicks with sound and motion. UI polish across every window: underline tabs, one button size, aligned numbers, card detail panes, clear empty and loading states, notice banners, steadier tooltips.
 
 This repository only holds the release zips and `repo.json` for Dalamud. The source is not here.
