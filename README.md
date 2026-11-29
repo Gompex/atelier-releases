@@ -2,7 +2,7 @@
 <p align="center"><b>PC-first windows for FINAL FANTASY XIV.</b><br>
 Mouse-and-keyboard replacements for the game's console-style windows, as a Dalamud plugin.</p>
 <p align="center">
-<img alt="Version 0.18.0.0" src="https://img.shields.io/badge/version-0.18.0.0-E09A2B">
+<img alt="Version 0.19.0.0" src="https://img.shields.io/badge/version-0.19.0.0-E09A2B">
 <img alt="Dalamud API 15" src="https://img.shields.io/badge/Dalamud%20API-15-3D63B8">
 <img alt="Skins: Ledger, Heraldry, Signal" src="https://img.shields.io/badge/skins-Ledger%20%C2%B7%20Heraldry%20%C2%B7%20Signal-2F7A4C">
 </p>
@@ -38,24 +38,24 @@ New versions arrive like any other plugin update.
 <td width="50%" valign="top"><img src="assets/crafting.png" alt="crafting"><br><b>Crafting &amp; Gathering log</b><br>Material trees with what you have, Craft now, and gathering spots on the map.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/market-board.png" alt="market-board"><br><b>Market Board</b><br>Search everything, see listings and recent sales, buy in one click.</td>
+<td width="50%" valign="top"><img src="assets/market-board.png" alt="market-board"><br><b>Market Board</b><br>Browse by category like the game, compare with what you wear, try on, buy in one click.</td>
+<td width="50%" valign="top"><img src="assets/materia.png" alt="materia"><br><b>Materia</b><br>Every piece with slots, stat caps and success chances up front; Meld and Retrieve in one click.</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><img src="assets/shop.png" alt="shop"><br><b>Vendor shops</b><br>Type a quantity and Buy. Try gear on before you pay.</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><img src="assets/teleport.png" alt="teleport"><br><b>Teleport</b><br>Every aetheryte with costs and favourites; one click teleports.</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><img src="assets/journal.png" alt="journal"><br><b>Journal</b><br>Active, completed and nearby quests; flag the next step on your map.</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><img src="assets/party-finder.png" alt="party-finder"><br><b>Party Finder</b><br>Listings with role slots, filtered to parties you can actually join.</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><img src="assets/achievements.png" alt="achievements"><br><b>Achievements &amp; Hunting Log</b><br>Progress, rewards, kill counts and zone maps.</td>
-</tr>
-<tr>
 <td width="50%" valign="top"><img src="assets/collections.png" alt="collections"><br><b>Collections</b><br>Mounts, minions, fashion accessories and emotes; summon in one click.</td>
-<td width="50%" valign="top"><img src="assets/social.png" alt="social"><br><b>Friends, FC and linkshells</b><br>Who's online, where they are, Tell and Invite.</td>
 </tr>
 <tr>
+<td width="50%" valign="top"><img src="assets/social.png" alt="social"><br><b>Friends, FC and linkshells</b><br>Who's online, where they are, Tell and Invite.</td>
 <td width="50%" valign="top"><img src="assets/retainers.png" alt="retainers"><br><b>Retainers</b><br>Every retainer and venture timer at a glance.</td>
-<td width="50%"></td>
 </tr>
 </table>
 
@@ -69,8 +69,8 @@ Also: **Glamour Dresser** (search, filters, one-click Restore and Try On) and **
 
 ## Version
 
-Current version: **0.18.0.0**
+Current version: **0.19.0.0**
 
-**What's new:** Glamour Dresser window. Duty Finder: big artwork banner and every duty's loot with Try on. Market Board: browse by category like the game, compare with what you wear, Try on. Shop: item details on hover. Character: helmet and visor toggles; right-click gear to dye, repair, glamour or desynthesise. Journal: levequests with the Initiate button. Buttons and lists respond to clicks with sound and motion. UI polish across every window: underline tabs, one button size, aligned numbers, card detail panes, clear empty and loading states, notice banners, steadier tooltips.
+**What's new:** New Materia window: every piece with slots in one list, stat caps and success chances before you try, warnings for over-cap stats and advanced slots, and one-click Meld and Retrieve through the game's own melding. Opens from the game's Materia Melding or Meld Materia on an item; switch it on in /atelier settings.
 
 This repository only holds the release zips and `repo.json` for Dalamud. The source is not here.
