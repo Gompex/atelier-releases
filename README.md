@@ -2,7 +2,7 @@
 <p align="center"><b>PC-first windows for FINAL FANTASY XIV.</b><br>
 Mouse-and-keyboard replacements for the game's console-style windows, as a Dalamud plugin.</p>
 <p align="center">
-<img alt="Version 0.26.0.0" src="https://img.shields.io/badge/version-0.26.0.0-E09A2B">
+<img alt="Version 0.30.0.0" src="https://img.shields.io/badge/version-0.30.0.0-E09A2B">
 <img alt="Dalamud API 15" src="https://img.shields.io/badge/Dalamud%20API-15-3D63B8">
 <img alt="Skins: Ledger, Heraldry, Signal" src="https://img.shields.io/badge/skins-Ledger%20%C2%B7%20Heraldry%20%C2%B7%20Signal-2F7A4C">
 </p>
@@ -69,8 +69,8 @@ Also: **Glamour Dresser** (search, filters, one-click Restore and Try On) and **
 
 ## Version
 
-Current version: **0.26.0.0**
+Current version: **0.30.0.0**
 
-**What's new:** 0.26: Character Profile tab (titles, gear condition, Repair), condition and spiritbond bars on gear, crafter/gatherer stats, Shift+click links items in chat, currency exchange shops (tomestones, gemstones), market listings show materia and sort by any column, Buy back tab, new Collectables appraiser window, Teleport banner with zone art and the game's favoured/free/home markers, Social rebuilt (Party, Search, Blocked tabs; Search Info and Adventurer Plate; opens from the Social hotkey), Party Finder language and purpose filters.
+**What's new:** Round 7: Inventory window with all item actions, Letters, Timers (daily/weekly checklist), Free Company panel in Social. Journal: Show on map opens the map on the next step like the game's Journal.
 
 This repository only holds the release zips and `repo.json` for Dalamud. The source is not here.
